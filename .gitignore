@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+*.npy
+*.npz
+*.mat
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+metrics.json
+normalization.json
+phase_reference*.json
+initial_phases*.json
